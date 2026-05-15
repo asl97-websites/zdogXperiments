@@ -12,7 +12,9 @@ To test the algorithms, just download the zip of this repository, unzip it, doub
 
 Follow this link to watch the live demo of this project :
 
-http://ledefrichoir.com/labo/zdogXperiments/
+~http://ledefrichoir.com/labo/zdogXperiments/~
+
+https://asl97-websites.github.io/zdogXperiments/
 
 The content of the project :
 
